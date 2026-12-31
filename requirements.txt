@@ -1,0 +1,5 @@
+# int8 (.bin) inference needs only numpy + Pillow.
+numpy>=1.26
+Pillow>=10.0
+# fp32 (.pt) inference additionally needs PyTorch (CPU is fine):
+# torch>=2.2
